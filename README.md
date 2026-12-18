@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>简体中文</b> · <a href="./README.en.md">English</a>
+  <b>English</b> · <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
 <p align="center">
@@ -20,16 +20,16 @@
   <a href="https://bilibili.com/user/yumingc233/"><img src="https://img.shields.io/badge/Bilibili-yumingc233-00a1d6?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
 </p>
 
-## 👋 关于我
+## 👋 About Me
 
-全栈开发者。我会把业务规则、日常的重复劳动和反复出问题的流程做成可用的软件，形式可以是 Web 应用、浏览器扩展、CLI，也可以是内部自动化脚本。
+Full-stack developer. I turn business rules, repetitive daily work, and error-prone processes into software that people actually use: a web app, a browser extension, a CLI, or an internal automation script.
 
-- 🌐 **全栈产品**：Vue / UniApp 前端 + Spring Boot 后端 + MySQL / Redis，交付过多个微信小程序
-- 🏭 **工业流程自动化**：用 Perl / Python 为 PCB CAM 工程编写规则检查和流程自动化脚本
-- 🤖 **AI Agent 工具链**：LLM 结构化抽取、MCP、浏览器扩展与 CLI 工作流
-- 🧩 **开发者工具**：VS Code 扩展、Linux 桌面与终端小工具
+- 🌐 **Full-stack products**: Vue / UniApp frontends, Spring Boot backends and MySQL / Redis; shipped several WeChat Mini Programs
+- 🏭 **Industrial automation**: rule checks and workflow automation scripts for PCB CAM engineering, in Perl / Python
+- 🤖 **AI agent tooling**: structured extraction with LLMs, MCP, browser extensions and CLI workflows
+- 🧩 **Developer tools**: VS Code extensions, Linux desktop and terminal utilities
 
-## 🛠️ 技术栈
+## 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,vue,react,html,css,sass,vite&perline=8" alt="Frontend" /><br/>
@@ -38,31 +38,16 @@
   <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,tauri,raspberrypi,notion&perline=8" alt="Cross-platform" />
 </p>
 
-## 🧭 能力方向
+## 🧭 Focus Areas
 
-```mermaid
-mindmap
-  root((YuMingC233))
-    全栈开发
-      Vue / UniApp
-      Spring Boot
-      MySQL / Redis
-      微信小程序
-    自动化
-      PCB CAM 规则检查
-      Perl / Python 脚本
-      adb / Shell 控制
-    AI 工具链
-      LLM 结构化抽取
-      浏览器扩展 Agent
-      MCP / CLI
-    开发者工具
-      VS Code 扩展
-      Linux 桌面工具
-      终端阅读器
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mermaid.ink/img/bWluZG1hcAogIHJvb3QoKFl1TWluZ0MyMzMpKQogICAgRnVsbC1zdGFjawogICAgICBWdWUgLyBVbmlBcHAKICAgICAgU3ByaW5nIEJvb3QKICAgICAgTXlTUUwgLyBSZWRpcwogICAgICBXZUNoYXQgTWluaSBQcm9ncmFtcwogICAgQXV0b21hdGlvbgogICAgICBQQ0IgQ0FNIHJ1bGUgY2hlY2tzCiAgICAgIFBlcmwgLyBQeXRob24gc2NyaXB0cwogICAgICBhZGIgLyBTaGVsbCBjb250cm9sCiAgICBBSSB0b29saW5nCiAgICAgIExMTSBzdHJ1Y3R1cmVkIGV4dHJhY3Rpb24KICAgICAgQnJvd3NlciBleHRlbnNpb24gYWdlbnRzCiAgICAgIE1DUCAvIENMSQogICAgRGV2ZWxvcGVyIHRvb2xzCiAgICAgIFZTIENvZGUgZXh0ZW5zaW9ucwogICAgICBMaW51eCBkZXNrdG9wIHRvb2xzCiAgICAgIFRlcm1pbmFsIHJlYWRlcnMK?type=png&width=1000&theme=dark&bgColor=!0d1117" />
+    <img src="https://mermaid.ink/img/bWluZG1hcAogIHJvb3QoKFl1TWluZ0MyMzMpKQogICAgRnVsbC1zdGFjawogICAgICBWdWUgLyBVbmlBcHAKICAgICAgU3ByaW5nIEJvb3QKICAgICAgTXlTUUwgLyBSZWRpcwogICAgICBXZUNoYXQgTWluaSBQcm9ncmFtcwogICAgQXV0b21hdGlvbgogICAgICBQQ0IgQ0FNIHJ1bGUgY2hlY2tzCiAgICAgIFBlcmwgLyBQeXRob24gc2NyaXB0cwogICAgICBhZGIgLyBTaGVsbCBjb250cm9sCiAgICBBSSB0b29saW5nCiAgICAgIExMTSBzdHJ1Y3R1cmVkIGV4dHJhY3Rpb24KICAgICAgQnJvd3NlciBleHRlbnNpb24gYWdlbnRzCiAgICAgIE1DUCAvIENMSQogICAgRGV2ZWxvcGVyIHRvb2xzCiAgICAgIFZTIENvZGUgZXh0ZW5zaW9ucwogICAgICBMaW51eCBkZXNrdG9wIHRvb2xzCiAgICAgIFRlcm1pbmFsIHJlYWRlcnMK?type=png&width=1000&theme=default&bgColor=!ffffff" alt="Focus areas mind map" />
+  </picture>
+</p>
 
-## 🚀 代表项目
+## 🚀 Featured Projects
 
 <p align="center">
   <a href="https://github.com/YuMingC233/goofish_timetable_agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YuMingC233&repo=goofish_timetable_agent&theme=transparent&hide_border=true" alt="goofish_timetable_agent" /></a>
@@ -73,27 +58,25 @@ mindmap
   <a href="https://github.com/YuMingC233/raspberry_llm"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YuMingC233&repo=raspberry_llm&theme=transparent&hide_border=true" alt="raspberry_llm" /></a>
 </p>
 
-| 项目 | 解决的问题 | 技术 |
+| Project | Problem it solves | Tech |
 | --- | --- | --- |
-| [goofish_timetable_agent](https://github.com/YuMingC233/goofish_timetable_agent) | 从闲鱼会话里用 AI 抽取任务和截止时间，检测排期冲突，并同步到 Notion 日历 | TypeScript · 浏览器扩展 · LLM · Notion API |
-| [w3m-tieba-browse-cgi-script](https://github.com/YuMingC233/w3m-tieba-browse-cgi-script) | 在终端里用 w3m 阅读清理过的贴吧页面，支持归档导出 JSON / Markdown | Python · CGI · HTML 解析 |
-| [vscode-plugin-swimming-continue](https://github.com/YuMingC233/vscode-plugin-swimming-continue) | 用 Node 20 重写一个停更的 VS Code 插件，并新增按键映射模式 | TypeScript · VS Code API |
-| [vscode-mobi-reader](https://github.com/YuMingC233/vscode-mobi-reader) | 在 VS Code 中预览 MOBI 电子书并导出为 Markdown | JavaScript · VS Code API |
-| [phone_clashmeta_cli](https://github.com/YuMingC233/phone_clashmeta_cli) | 通过 adb 控制手机上的网络与代理，提供 CLI 和 React Web 控制台 | Shell · Node.js · React · adb |
-| [raspberry_llm](https://github.com/YuMingC233/raspberry_llm) | 用树莓派加音频 HAT 做的语音大模型助手 | Python · Raspberry Pi |
+| [goofish_timetable_agent](https://github.com/YuMingC233/goofish_timetable_agent) | Uses AI to pull tasks and deadlines out of Xianyu seller chats, flags schedule conflicts, and syncs to a Notion calendar | TypeScript · Browser extension · LLM · Notion API |
+| [w3m-tieba-browse-cgi-script](https://github.com/YuMingC233/w3m-tieba-browse-cgi-script) | Read cleaned-up Baidu Tieba pages in the terminal with w3m, with JSON / Markdown archive export | Python · CGI · HTML parsing |
+| [vscode-plugin-swimming-continue](https://github.com/YuMingC233/vscode-plugin-swimming-continue) | A Node 20 rewrite of an abandoned VS Code extension, with a new key-mapping mode | TypeScript · VS Code API |
+| [vscode-mobi-reader](https://github.com/YuMingC233/vscode-mobi-reader) | Preview MOBI e-books in VS Code and export them to Markdown | JavaScript · VS Code API |
+| [phone_clashmeta_cli](https://github.com/YuMingC233/phone_clashmeta_cli) | Controls a phone's network and proxy over adb, with a CLI and a React web console | Shell · Node.js · React · adb |
+| [raspberry_llm](https://github.com/YuMingC233/raspberry_llm) | A voice LLM assistant on a Raspberry Pi with an audio HAT | Python · Raspberry Pi |
 
-## 🗺️ 成长路线
+## 🗺️ Journey
 
-```mermaid
-timeline
-  2021 : C# / JavaScript 课程项目 : 管理系统与个人博客
-  2023 : 微信小程序全栈开发 : UniApp + Spring Boot + Redis/MySQL : 树莓派语音大模型助手
-  2024 : Vue + Naive UI 前端交付 : Kotlin Web 与 Android AI 应用
-  2025 : PCB CAM 工程支援 : Perl/Python 规则检查与流程自动化
-  2026 : AI Agent 与开发者工具 : 浏览器扩展、VS Code 扩展、CLI
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mermaid.ink/img/dGltZWxpbmUKICAyMDIxIDogQyMgLyBKYXZhU2NyaXB0IGNvdXJzZXdvcmsgOiBNYW5hZ2VtZW50IHN5c3RlbXMgYW5kIGEgcGVyc29uYWwgYmxvZwogIDIwMjMgOiBGdWxsLXN0YWNrIFdlQ2hhdCBNaW5pIFByb2dyYW1zIDogVW5pQXBwICsgU3ByaW5nIEJvb3QgKyBSZWRpcy9NeVNRTCA6IFJhc3BiZXJyeSBQaSB2b2ljZSBMTE0gYXNzaXN0YW50CiAgMjAyNCA6IFZ1ZSArIE5haXZlIFVJIGZyb250ZW5kIGRlbGl2ZXJ5IDogS290bGluIHdlYiBhbmQgQW5kcm9pZCBBSSBhcHBzCiAgMjAyNSA6IFBDQiBDQU0gZW5naW5lZXJpbmcgc3VwcG9ydCA6IFBlcmwvUHl0aG9uIHJ1bGUgY2hlY2tzIGFuZCB3b3JrZmxvdyBhdXRvbWF0aW9uCiAgMjAyNiA6IEFJIGFnZW50cyBhbmQgZGV2ZWxvcGVyIHRvb2xzIDogQnJvd3NlciBleHRlbnNpb25zLCBWUyBDb2RlIGV4dGVuc2lvbnMsIENMSXMK?type=png&width=1000&theme=dark&bgColor=!0d1117" />
+    <img src="https://mermaid.ink/img/dGltZWxpbmUKICAyMDIxIDogQyMgLyBKYXZhU2NyaXB0IGNvdXJzZXdvcmsgOiBNYW5hZ2VtZW50IHN5c3RlbXMgYW5kIGEgcGVyc29uYWwgYmxvZwogIDIwMjMgOiBGdWxsLXN0YWNrIFdlQ2hhdCBNaW5pIFByb2dyYW1zIDogVW5pQXBwICsgU3ByaW5nIEJvb3QgKyBSZWRpcy9NeVNRTCA6IFJhc3BiZXJyeSBQaSB2b2ljZSBMTE0gYXNzaXN0YW50CiAgMjAyNCA6IFZ1ZSArIE5haXZlIFVJIGZyb250ZW5kIGRlbGl2ZXJ5IDogS290bGluIHdlYiBhbmQgQW5kcm9pZCBBSSBhcHBzCiAgMjAyNSA6IFBDQiBDQU0gZW5naW5lZXJpbmcgc3VwcG9ydCA6IFBlcmwvUHl0aG9uIHJ1bGUgY2hlY2tzIGFuZCB3b3JrZmxvdyBhdXRvbWF0aW9uCiAgMjAyNiA6IEFJIGFnZW50cyBhbmQgZGV2ZWxvcGVyIHRvb2xzIDogQnJvd3NlciBleHRlbnNpb25zLCBWUyBDb2RlIGV4dGVuc2lvbnMsIENMSXMK?type=png&width=1000&theme=default&bgColor=!ffffff" alt="Journey timeline" />
+  </picture>
+</p>
 
-## 📊 GitHub 数据
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=YuMingC233&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub stats" />
