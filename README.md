@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <b>简体中文</b> · <a href="./README.en.md">English</a>
+</p>
+
+<p align="center">
   <a href="https://yumingc233.github.io/"><img src="https://img.shields.io/badge/Blog-YuMingC233.github.io-24292f?style=flat-square&logo=githubpages" alt="Blog" /></a>
   <a href="https://juejin.cn/user/759086764538045"><img src="https://img.shields.io/badge/Juejin-%E6%8E%98%E9%87%91-1e80ff?style=flat-square&logo=juejin&logoColor=white" alt="Juejin" /></a>
   <a href="https://www.zhihu.com/people/yu-ming-da-da"><img src="https://img.shields.io/badge/Zhihu-%E7%9F%A5%E4%B9%8E-0084ff?style=flat-square&logo=zhihu&logoColor=white" alt="Zhihu" /></a>
